@@ -1,0 +1,214 @@
+{
+  "main": {
+    "id": "2349b50d36bc4ca1",
+    "type": "split",
+    "children": [
+      {
+        "id": "cb3c13d4e481d295",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "802308792f61cfef",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9f77e53be046a981",
+    "type": "split",
+    "children": [
+      {
+        "id": "1063b9b907313dba",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f0c925fa701e993b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "2a4fedd50b0aa145",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "9f1dfb7dc9683db2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "3c2ecab8c293f652",
+    "type": "split",
+    "children": [
+      {
+        "id": "64f77f844cc59ee8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8f7f7a88572d66d6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "README.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for README"
+            }
+          },
+          {
+            "id": "4986daa380073a82",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "emr.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from emr"
+            }
+          },
+          {
+            "id": "57c3f8aeb98691c9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "4ea5ad540df9440b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "210e73575b5c3d9e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "emr.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of emr"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "802308792f61cfef",
+  "lastOpenFiles": [
+    "_aws_service.md",
+    "README.md",
+    "migrate on prem database to aws.md",
+    "snowball_edge.md",
+    "ebs.md",
+    "consolidate multiple DBs.md",
+    "streaming log data to s3.md",
+    "storage.md",
+    "s3.md",
+    "glue_databrew.md",
+    "kinesis_firehose.md",
+    "opensearch.md",
+    "bi.md",
+    "visualisation.md",
+    "real time processing of lots of small files.md",
+    "redshift.md",
+    "_use_case.md",
+    "streaming.md",
+    "rds.md",
+    "log files.md",
+    "database.md",
+    "_concept.md",
+    "grafana.md",
+    "glue job.md",
+    "emr.md",
+    "quicksight.md"
+  ]
+}

@@ -1,0 +1,6 @@
+---
+aliases:
+  - dashboarding
+---
+
+[[_concept]]
