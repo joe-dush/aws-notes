@@ -8,17 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "802308792f61cfef",
+            "id": "384b87f4d026ed2c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "s3.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "s3"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "sse",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -74,11 +74,13 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "3c2ecab8c293f652",
@@ -94,9 +96,9 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
-                "collapseAll": false,
-                "extraContext": false,
+                "file": "s3.md",
+                "collapseAll": true,
+                "extraContext": true,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
                 "searchQuery": "",
@@ -104,7 +106,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for README"
+              "title": "Backlinks for s3"
             }
           },
           {
@@ -182,33 +184,33 @@
       "bases:Create new base": false
     }
   },
-  "active": "802308792f61cfef",
+  "active": "384b87f4d026ed2c",
   "lastOpenFiles": [
-    "_aws_service.md",
-    "README.md",
-    "migrate on prem database to aws.md",
-    "snowball_edge.md",
-    "ebs.md",
-    "consolidate multiple DBs.md",
-    "streaming log data to s3.md",
-    "storage.md",
-    "s3.md",
-    "glue_databrew.md",
-    "kinesis_firehose.md",
-    "opensearch.md",
-    "bi.md",
-    "visualisation.md",
-    "real time processing of lots of small files.md",
     "redshift.md",
-    "_use_case.md",
+    "sse_s3.md",
+    "kms.md",
+    "share rds snapshot with another account.md",
+    "appflow.md",
+    "efs.md",
+    "ebs.md",
+    "networking.md",
+    "site_to_site_vpn.md",
+    "direct_connect.md",
+    "kinesis_data_analytics.md",
+    "sql.md",
+    "glue_data_studio.md",
+    "compute.md",
+    "glue_databrew.md",
+    "glue_python_shell_job.md",
+    "glue.md",
+    "datasync.md",
+    "kinesis_firehose.md",
     "streaming.md",
-    "rds.md",
-    "log files.md",
-    "database.md",
-    "_concept.md",
-    "grafana.md",
-    "glue job.md",
-    "emr.md",
-    "quicksight.md"
+    "nacl.md",
+    "stateless_firewall.md",
+    "stateful_firewall.md",
+    "security_group.md",
+    "vpc.md",
+    "firewall.md"
   ]
 }

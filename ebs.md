@@ -6,6 +6,8 @@ After you attach a volume to an [[ec2]] instance, think of it as a hard drive th
 
 Data is persisted when the ec2 instance shuts down and starts up. (the instance also has ephemeral storage)
 
+Can be "plugged in" to multiple ec2 instances (including [[ecs]] cluster instances), if it's an io1 or io2 and the instances are nitro type
+
 
 - volume types
 	- ssd backed

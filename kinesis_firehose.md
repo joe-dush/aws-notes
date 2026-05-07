@@ -2,10 +2,12 @@
 
 > for streaming high throughput data into AWS destinations
 
-, [[kinesis_data_streams]] is for INGESTING and processing data (real time), [[kinesis_firehose]] is for LOADING data to destinations (near real time)
 
 - Auto scales to handle throughput
+	- reduces the likelyhood of throttling, without requiring a limit increase
 - Buffers data based on size and time
+	- the buffer size changes proportionally and inversely to the capacity change. I.e. higher capacity, lots of small files
+	- if there is a lag in the source system, firehose increases the buffer size to catch up, and make sure all data is delivered to dest (e.g. [[s3]])
 - supports on the fly transformations using lambda
 	- in some cases this can be inefficient though
 

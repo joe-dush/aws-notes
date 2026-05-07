@@ -16,10 +16,14 @@
 	- [[dynamo_db]]
 	- [[s3]]
 	- [[hdfs]][[?]]
+		- it's ephemeral storage. Reclaimed when you terminate an emr cluster
+	- [[emrfs]] an implementation of hdfs that all emr clusters use. emr <-> s3
+		- persistent
 - scaling
 	- [[emr_managed_scaling]]
 - HA
 	- can provision multiple [[emr_master_nodes]]
+	- emr cluster can only reside in one AZ!
 
 - metrics
 	- YARNMemoryAvailablePercentage
