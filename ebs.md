@@ -23,7 +23,7 @@ Can be "plugged in" to multiple ec2 instances (including [[ecs]] cluster instanc
 	- gp2/gp3 (general purpose SSD)
 		- transactional workloads
 		- virtual desktops
-		- mid size, single instance [[database]]
+		- mid size, single instance database
 		- interactive applications
 		- boot volumes
 		- dev/test env

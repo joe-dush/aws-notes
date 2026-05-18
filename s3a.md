@@ -1,0 +1,1 @@
+> [[s3]] file system connector and [[hadoop]] compatible file system client. Allows [[emr]] [[hadoop]] [[spark]] to write directly to s3

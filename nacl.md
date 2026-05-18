@@ -6,3 +6,5 @@ aliases:
 
 > A [[stateless_firewall]] that controls all traffic entering or leaving an entire [[subnet]] within a [[vpc]].
 
+Rules are ordered
+

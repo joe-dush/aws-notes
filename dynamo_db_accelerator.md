@@ -5,4 +5,4 @@ aliases:
 [[dynamo_db]]
 
 
-in-memory cache for dynamodb
+> in-memory cache for dynamodb
